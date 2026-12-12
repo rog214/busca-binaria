@@ -14,7 +14,7 @@ Jogo interativo de adivinhação onde você descobre um número secreto escolhid
 
 ## Demonstração ao Vivo
 
-**[Acessar Adivinhe o Número](https://rog214.github.io/BuscaBinaria/)**
+**[Acessar Adivinhe o Número](https://rog214.github.io/busca-binaria/)**
 
 ## Como Jogar
 
